@@ -1,0 +1,44 @@
+[
+    {
+        "transactionName": "uspstestExists",
+        "transactionLabel": "A test uspstestExists transaction",
+        "arguments": [
+            "001"
+        ],
+        "transientData": {}
+    },
+    {
+        "transactionName": "createUspstest",
+        "transactionLabel": "A test createUspstest transaction",
+        "arguments": [
+            "001",
+            "some value"
+        ],
+        "transientData": {}
+    },
+    {
+        "transactionName": "readUspstest",
+        "transactionLabel": "A test readUspstest transaction",
+        "arguments": [
+            "001"
+        ],
+        "transientData": {}
+    },
+    {
+        "transactionName": "updateUspstest",
+        "transactionLabel": "A test updateUspstest transaction",
+        "arguments": [
+            "001",
+            "some other value"
+        ],
+        "transientData": {}
+    },
+    {
+        "transactionName": "deleteUspstest",
+        "transactionLabel": "A test deleteUspstest transaction",
+        "arguments": [
+            "001"
+        ],
+        "transientData": {}
+    }
+]

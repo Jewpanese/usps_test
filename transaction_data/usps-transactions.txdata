@@ -1,0 +1,44 @@
+[
+    {
+        "transactionName": "uspsExists",
+        "transactionLabel": "A test uspsExists transaction",
+        "arguments": [
+            "001"
+        ],
+        "transientData": {}
+    },
+    {
+        "transactionName": "createUsps",
+        "transactionLabel": "A test createUsps transaction",
+        "arguments": [
+            "001",
+            "some value"
+        ],
+        "transientData": {}
+    },
+    {
+        "transactionName": "readUsps",
+        "transactionLabel": "A test readUsps transaction",
+        "arguments": [
+            "001"
+        ],
+        "transientData": {}
+    },
+    {
+        "transactionName": "updateUsps",
+        "transactionLabel": "A test updateUsps transaction",
+        "arguments": [
+            "001",
+            "some other value"
+        ],
+        "transientData": {}
+    },
+    {
+        "transactionName": "deleteUsps",
+        "transactionLabel": "A test deleteUsps transaction",
+        "arguments": [
+            "001"
+        ],
+        "transientData": {}
+    }
+]
